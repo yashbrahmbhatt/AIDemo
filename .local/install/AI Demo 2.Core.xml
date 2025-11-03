@@ -1,0 +1,151 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AI Demo 2.Core</name>
+    </assembly>
+    <members>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateValidInvoice">
+            <summary>
+            Creates a valid invoice with all required fields for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateValidVendor">
+            <summary>
+            Creates a valid vendor information object
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateValidLineItems">
+            <summary>
+            Creates valid line items for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidNumber(System.String)">
+            <summary>
+            Creates an invoice with invalid invoice number for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidDate(System.Nullable{System.DateTime})">
+            <summary>
+            Creates an invoice with invalid date for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidAmount(System.Decimal)">
+            <summary>
+            Creates an invoice with invalid amount for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithUnknownVendor">
+            <summary>
+            Creates an invoice with unknown vendor for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithoutPO(System.Decimal)">
+            <summary>
+            Creates an invoice without purchase order for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateHighValueInvoice(System.Decimal)">
+            <summary>
+            Creates an invoice with excessive amount for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidLineItems">
+            <summary>
+            Creates an invoice with invalid line items for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateFutureDatedInvoice">
+            <summary>
+            Creates an invoice with future date for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateOldDatedInvoice">
+            <summary>
+            Creates an invoice with old date for testing
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithMismatchedTotal">
+            <summary>
+            Creates an invoice with mismatched total amount
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithExcessiveTax">
+            <summary>
+            Creates an invoice with excessive tax amount
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidCurrency">
+            <summary>
+            Creates an invoice with invalid currency
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithInvalidPO">
+            <summary>
+            Creates an invoice with invalid PO number
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.CreateInvoiceWithMissingFields">
+            <summary>
+            Creates an invoice with blank required fields
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.HasExpectedError(AIDemo2.ValidationResult,System.String,AIDemo2.ValidationSeverity)">
+            <summary>
+            Validates that a validation result contains expected error
+            </summary>
+        </member>
+        <member name="M:AIDemo2.Tests.TestHelpers.HasExpectedWarning(AIDemo2.ValidationResult,System.String)">
+            <summary>
+            Validates that a validation result contains expected warning
+            </summary>
+        </member>
+        <member name="T:AIDemo2.Tests.TestHelpers.BoundaryValues">
+            <summary>
+            Creates test data for boundary value testing
+            </summary>
+        </member>
+        <member name="T:AIDemo2.Tests.TestHelpers.TestVendors">
+            <summary>
+            Creates test vendor data
+            </summary>
+        </member>
+        <member name="T:AIDemo2.Tests.TestHelpers.TestPurchaseOrders">
+            <summary>
+            Creates test purchase order data
+            </summary>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.CodedWorkflowExample(System.Boolean)">
+            <summary>
+            Invokes the CodedWorkflowExample.cs
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.CodedWorkflowExample">
+            <summary>
+            Invokes the CodedWorkflowExample.cs
+            </summary>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.InvoiceValidationWorkflow(AIDemo2.Invoice,System.Boolean)">
+            <summary>
+            Invokes the InvoiceValidationWorkflow.cs
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.InvoiceValidationWorkflow(AIDemo2.Invoice)">
+            <summary>
+            Invokes the InvoiceValidationWorkflow.cs
+            </summary>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.Main(System.Boolean)">
+            <summary>
+            Invokes the Main.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:AIDemo2.WorkflowRunnerService.Main">
+            <summary>
+            Invokes the Main.xaml
+            </summary>
+        </member>
+    </members>
+</doc>

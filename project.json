@@ -1,0 +1,224 @@
+{
+  "name": "AI Demo 2",
+  "projectId": "66a25912-039c-4c4d-b52e-5b344214e266",
+  "description": "Blank Process",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "[3.3.0-preview]",
+    "UiPath.Mail.Activities": "[2.5.0-preview]",
+    "UiPath.System.Activities": "[25.10.2]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.UIAutomation.Activities": "[25.10.16]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "25.10.1.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\TestHelpers.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "b2c3d4e5-f6a7-8901-2345-678901bcdef0",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\ComprehensiveValidationTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "c3d4e5f6-a7b8-9012-3456-789012cdef01",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\CompleteFailureTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "d4e5f6a7-b8c9-0123-4567-890123def012",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\InvoiceHeaderValidation\\ValidInvoiceNumberTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "e5f6a7b8-c9d0-1234-5678-901234ef0123",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\InvoiceHeaderValidation\\EmptyInvoiceNumberTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "f6a7b8c9-d0e1-2345-6789-012345f01234",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\InvoiceHeaderValidation\\InvalidInvoiceNumberFormatTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "a7b8c9d0-e1f2-3456-789a-123456012345",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\InvoiceHeaderValidation\\FutureDateInvoiceTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "b8c9d0e1-f2a3-4567-89ab-234567123456",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\InvoiceHeaderValidation\\OldDateInvoiceTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "c9d0e1f2-a3b4-5678-9abc-345678234567",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\VendorInformation\\ValidVendorInformationTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "d0e1f2a3-b4c5-6789-abcd-456789345678",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\VendorInformation\\UnknownVendorTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "e1f2a3b4-c5d6-789a-bcde-567890456789",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\VendorInformation\\MissingVendorInformationTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "f2a3b4c5-d6e7-89ab-cdef-678901567890",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\FinancialValidation\\ValidAmountRangeTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "a3b4c5d6-e7f8-9abc-def0-789012678901",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\FinancialValidation\\ExcessiveAmountTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "b4c5d6e7-f8a9-abcd-ef01-890123789012",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\FinancialValidation\\ZeroAmountTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "c5d6e7f8-a9ba-bcde-f012-901234890123",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\FinancialValidation\\ExcessiveTaxAmountTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "d6e7f8a9-bacb-cdef-0123-012345901234",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\FinancialValidation\\InvalidCurrencyTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "e7f8a9ba-cbdc-def0-1234-123456012345",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\PurchaseOrderMatching\\ValidPurchaseOrderTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "f8a9bacb-dced-ef01-2345-234567123456",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\PurchaseOrderMatching\\MissingPurchaseOrderTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "a9bacbdc-edfe-f012-3456-345678234567",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\PurchaseOrderMatching\\InvalidPurchaseOrderFormatTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "bacbdced-fef0-0123-4567-456789345678",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\LineItemValidation\\InvalidLineItemsTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "acbdcedf-ef01-1234-5678-567890456789",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\LineItemValidation\\EmptyLineItemsTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "cbdcedef-f012-2345-6789-678901567890",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\ApprovalWorkflow\\DepartmentManagerApprovalTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "bdcedef0-0123-3456-789a-789012678901",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\ApprovalWorkflow\\DirectorApprovalTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "dcedef01-1234-4567-89ab-890123789012",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\ApprovalWorkflow\\NewVendorApprovalTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "cedef012-2345-5678-9abc-901234890123",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\BusinessRules\\HighValueBudgetWarningTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "edef0123-3456-6789-abcd-012345901234",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\BusinessRules\\ContractComplianceCheckTest.cs"
+      },
+      {
+        "editingStatus": "Publishable",
+        "testCaseId": "def01234-4567-789a-bcde-123456012345",
+        "testCaseType": "TestCase",
+        "fileName": "Tests\\BusinessRules\\TotalAmountCalculationTest.cs"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b09e1580-bafa-4a95-8360-da0edc1d78df",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}
